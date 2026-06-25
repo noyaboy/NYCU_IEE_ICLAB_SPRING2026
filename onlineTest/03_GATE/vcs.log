@@ -1,0 +1,322 @@
+Command: vcs -timescale=1ns/1fs -j8 -sverilog +v2k -full64 -Mupdate -R -debug_access+all \
+-f filelist.f -o simv -l vcs.log -P /usr/cad/synopsys/verdi/2019.06//share/PLI/VCS/linux64/novas.tab \
+/usr/cad/synopsys/verdi/2019.06//share/PLI/VCS/linux64/pli.a -v /RAID2/COURSE/BackUp/2023_Spring/iclab/iclabta01/UMC018_CBDK/CIC/Verilog/fsa0m_a_generic_core_30.lib.src \
++define+GATE +maxdelays +neg_tchk +nowarnNTCDSN
+*** Using c compiler gcc instead of cc ...
+                         Chronologic VCS (TM)
+         Version T-2022.06_Full64 -- Tue Apr 14 16:01:11 2026
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'TESTBED.v'
+Parsing included file 'PATTERN.v'.
+Back to file 'TESTBED.v'.
+Parsing included file 'OT_DESIGN_SYN.v'.
+Back to file 'TESTBED.v'.
+Parsing design file '../04_MEM/SUMA180_4096X8X1BM4.v'
+Parsing library file '/RAID2/COURSE/BackUp/2023_Spring/iclab/iclabta01/UMC018_CBDK/CIC/Verilog/fsa0m_a_generic_core_30.lib.src'
+Top Level Modules:
+       TESTBED
+TimeScale is 10 ps / 1 ps
+
+Warning-[TFIPC] Too few instance port connections
+OT_DESIGN_SYN.v, 26625
+OT_DESIGN, "FA1S U24882( .A (n23454),  .B (n38280),  .CI (n23453),  .CO (n22594));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+OT_DESIGN_SYN.v, 26626
+OT_DESIGN, "FA1S U24883( .A (n23324),  .B (n38278),  .CI (n22594),  .CO (n22595));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+OT_DESIGN_SYN.v, 27490
+OT_DESIGN, "FA1S U25382( .A (n24475),  .B (ans1[1]),  .CI (n23027),  .CO (n23028));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+OT_DESIGN_SYN.v, 27491
+OT_DESIGN, "FA1S U25383( .A (n24480),  .B (ans1[2]),  .CI (n23028),  .CO (n23029));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+OT_DESIGN_SYN.v, 27492
+OT_DESIGN, "FA1S U25384( .A (n24504),  .B (ans1[3]),  .CI (n23029),  .CO (n23030));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+OT_DESIGN_SYN.v, 27493
+OT_DESIGN, "FA1S U25385( .A (n24485),  .B (ans1[4]),  .CI (n23030),  .CO (n23031));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+OT_DESIGN_SYN.v, 27494
+OT_DESIGN, "FA1S U25386( .A (n24522),  .B (ans1[5]),  .CI (n23031),  .CO (n23032));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+OT_DESIGN_SYN.v, 27495
+OT_DESIGN, "FA1S U25387( .A (n24511),  .B (ans1[6]),  .CI (n23032),  .CO (n23033));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+OT_DESIGN_SYN.v, 27496
+OT_DESIGN, "FA1S U25388( .A (n24494),  .B (ans1[7]),  .CI (n23033),  .CO (n23034));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+   ***   $sdf_annotate() version 1.2R
+   ***    SDF file: "OT_DESIGN_SYN.sdf"
+   ***    Annotation scope: TESTBED.u_design
+   ***    No MTM selection argument specified
+   ***    No SCALE FACTORS argument specified
+   ***    No SCALE TYPE argument specified
+   ***    MTM selection defaulted to "TOOL_CONTROL":
+               (+maxdelays compiled, MAXIMUM delays selected)
+   ***    SCALE FACTORS defaulted to "1.0:1.0:1.0":
+   ***    SCALE TYPE defaulted to: "FROM_MTM"
+   ***    Turnoff delay: "FROM_FILE"
+   ***    Approximation (mipd) policy: "MAXIMUM"
+
+   ***    SDF annotation begin: Tue Apr 14 16:01:13 2026
+
+
+SDF Info: +pulse_r/100, +pulse_e/100 in effect
+
+Warning-[SDFCOM_CFTC] Cannot find timing check 
+OT_DESIGN_SYN.sdf, 755970
+module: QDFFRBS, "instance: TESTBED.u_design.out_image_reg_7__8__6_"
+  SDF Warning: Cannot find timing check $hold(posedge CK,posedge RB,...)
+      
+
+
+Warning-[SDFCOM_CFTC] Cannot find timing check 
+OT_DESIGN_SYN.sdf, 755991
+module: QDFFRBS, "instance: TESTBED.u_design.out_image_reg_3__1__0_"
+  SDF Warning: Cannot find timing check $hold(posedge CK,posedge RB,...)
+      
+
+
+Warning-[SDFCOM_CFTC] Cannot find timing check 
+OT_DESIGN_SYN.sdf, 756012
+module: QDFFRBS, "instance: TESTBED.u_design.out_image_reg_3__13__0_"
+  SDF Warning: Cannot find timing check $hold(posedge CK,posedge RB,...)
+      
+
+
+Warning-[SDFCOM_CFTC] Cannot find timing check 
+OT_DESIGN_SYN.sdf, 756033
+module: QDFFRBS, "instance: TESTBED.u_design.out_image_reg_3__2__4_"
+  SDF Warning: Cannot find timing check $hold(posedge CK,posedge RB,...)
+      
+
+
+Warning-[SDFCOM_CFTC] Cannot find timing check 
+OT_DESIGN_SYN.sdf, 756054
+module: QDFFRBS, "instance: TESTBED.u_design.out_image_reg_11__11__6_"
+  SDF Warning: Cannot find timing check $hold(posedge CK,posedge RB,...)
+      
+
+
+Warning-[SDFCOM_CFTC] Cannot find timing check 
+OT_DESIGN_SYN.sdf, 756075
+module: QDFFRBS, "instance: TESTBED.u_design.out_image_reg_11__10__2_"
+  SDF Warning: Cannot find timing check $hold(posedge CK,posedge RB,...)
+      
+
+
+Warning-[SDFCOM_CFTC] Cannot find timing check 
+OT_DESIGN_SYN.sdf, 756096
+module: QDFFRBS, "instance: TESTBED.u_design.out_image_reg_5__12__0_"
+  SDF Warning: Cannot find timing check $hold(posedge CK,posedge RB,...)
+      
+
+
+Warning-[SDFCOM_CFTC] Cannot find timing check 
+OT_DESIGN_SYN.sdf, 756117
+module: QDFFRBS, "instance: TESTBED.u_design.out_image_reg_3__14__2_"
+  SDF Warning: Cannot find timing check $hold(posedge CK,posedge RB,...)
+      
+
+
+Warning-[SDFCOM_CFTC] Cannot find timing check 
+OT_DESIGN_SYN.sdf, 756138
+module: QDFFRBS, "instance: TESTBED.u_design.out_image_reg_3__3__0_"
+  SDF Warning: Cannot find timing check $hold(posedge CK,posedge RB,...)
+      
+
+All future warnings not reported; use +sdfverbose to report them.
+
+Warning-[SDFCOM_CFTC] Cannot find timing check 
+OT_DESIGN_SYN.sdf, 756159
+module: QDFFRBS, "instance: TESTBED.u_design.out_image_reg_3__3__2_"
+  SDF Warning: Cannot find timing check $hold(posedge CK,posedge RB,...)
+      
+
+
+          Total errors: 0
+          Total warnings: 6389
+   ***    SDF annotation completed: Tue Apr 14 16:01:15 2026
+
+
+Starting vcs inline pass...
+
+Note-[VCS_PARAL] Parallel code-gen enabled
+  VCS is running with parallel code generation(-j)...
+
+109 modules and 2 UDPs read.
+recompiling module PATTERN
+	However, due to incremental compilation, only 1 module needs to be compiled. 
+make[1]: Entering directory `/RAID2/COURSE/2026_Spring/iclab/iclabTA06/ot/03_GATE/csrc' \
+
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+ld -shared  -Bsymbolic   -o .//../simv.daidir//_cuarc0.so objs/amcQw_d.o 
+rm -f _cuarc0.so
+if [ -x ../simv ]; then chmod a-x ../simv; fi
+g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir \
+-Wl,-rpath=/usr/cad/synopsys/vcs/2022.06/linux64/lib -L/usr/cad/synopsys/vcs/2022.06/linux64/lib \
+-Wl,-rpath-link=./  /usr/lib64/libnuma.so.1     _109030_archive_1.so _109212_archive_1.so \
+_prev_archive_1.so _cuarc0.so objs/udps/qndjy.o objs/udps/Sbaqa.o  SIM_l.o      rmapats_mop.o \
+rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o           -lvirsim -lerrorinf \
+-lsnpsmalloc -lvfs /usr/cad/synopsys/verdi/2019.06//share/PLI/VCS/linux64/pli.a  \
+-lvcsnew -lsimprofile -luclinative /usr/cad/synopsys/vcs/2022.06/linux64/lib/vcs_tls.o \
+-Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   \
+/usr/cad/synopsys/vcs/2022.06/linux64/lib/vcs_save_restore_new.o /usr/cad/synopsys/verdi/2019.06//share/PLI/VCS/LINUX64/pli.a \
+-ldl -lm  -lc -lpthread -ldl 
+../simv up to date
+make[1]: Leaving directory `/RAID2/COURSE/2026_Spring/iclab/iclabTA06/ot/03_GATE/csrc' \
+
+Command: /RAID2/COURSE/2026_Spring/iclab/iclabTA06/ot/03_GATE/./simv +v2k -a vcs.log +define+GATE +maxdelays +neg_tchk +nowarnNTCDSN
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06_Full64; Runtime version T-2022.06_Full64;  Apr 14 16:01 2026
+Doing SDF annotation ...... Done
+*====================================*&&&&#------=======*&&&&&&&#------======&&&&#=========#
+*==-======--------------------------=&&&&&=------=======*&&&&&&&=-----=======&&&&&=-=---===*
++-----------------------------------+&&&&#-------=======#&&&&&&*------=======&&&&#---------*
++-----------------------------------&&&&&*-:::---------=&&&&&&&=--:::------=+&&&&#---------*
++----------------------------------+&&&&&=:::::--------+&&&&&&#-::::-------=*&&&&*---------*
++----------------------------------*&&&&#-::::---------#&&&&&&-:::::-------=#&&&&=---------*
++----------------------------------#&&&&=-::::--------=&&&&&&*-::::--------=&&&&#----------*
++---------------------------------=&&&&#-::::--------=+&&&&&&=:::::--------*&&&&+----------*
++---------------------------------*&&&&*-::::---------#&&&&&*-:::::-------=&&&&&=----------*
++---------------------------------&&&&&=-::::--------=&&&&&#-:::::-------=#&&&&+-----------*
++--------------------------------=&&&&&-::::--------=#&&&&&=:::::--------+&&&&*------------*
++--------------------------------+&&&&*:::::--------+&&&&&+-:::::-------+&&&&&=------------*
++--------------------------------*&&&&=::::--------=#&&&&#--::::-------=&&&&&=-------------&
++--------------------------------#&&&#-::::--------+&&&&#-:::::-------=&&&&&=------------=#&
++--------------------------------#&&&*-:::--------=&&&&&=-:::::------=&&&&&+------------=##&
++-------------------------------=&&&&+-::::-------+&&&&*::-:::-------&&&&&=------------=##**
++-------------------------------+&&&&+:::::------=&&&&#-:::::------=&&&&&=------------=##*-*
++-------------------------------*&&&&=:::::-----=#&&&&--::::------=&&&&#--------------##+--*
++-------------------=+#&&&&&&&&&&&&&&-:::::----=*&&&&=-:::-:-----+&&&&+--------------##=---*
++-------------=*#&&&&&&&&&&&&&&&###+-:::::::---=&&&&&&&&&#-:----*&&&&=---------------------*
++---------+#&&&&&&&&&#*+--:---::::-:::::::::::--:=+++++++=:::--+&&&*-=&&&&*+=--------------*
++------*&&&&&&&&*----::::::::::::::::::::::::::::::::::::::::::---:-:-#&&&&&&&&*=----------*
++--=#&&&&&&&+----::::::::::::::::::::::::::::::::::::::::::::::::::::::---+&&&&&&&&*-------*
+**&&&&&&#=--::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::-::-+#&&&&&&#=---*
+@&&&&&+---:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::--=*&&&&&&#=*
+@&&*---:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::---#&&&&&@
+&=--::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::-=#&&@
++-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::---*@
++::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::--*
++::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::*
++::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::*
++::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::*
++::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::*
++::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::*
++::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::*
++:::::::::::::::::::::::::::::::::::-::::::::-==-:---::::::::::::::::::::::::::::::::::::::*
++::::::::::::::::::::::::::::::::::--+##=-::-#&#--#&=::::::::::::::-#+-:-----::::::::::::::*
++::::::::::::::::::::::-=#&&&&&&&#&&&&&&&&&&&&+--&&=::::::::::::::-:-&&&&&&&&&&&&&&&-::::::*
++::::::::::::::::::::::--+=-::::::::::::--==-::::::::::::::::::::::::::::::--=====-:-::::::*
++::::::::::::::::::::::-:::::::::::::::-::--:::::::::::::::::::::::::::::::-:--:--:::::::::*
++::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::*
++::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::*
++::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::*
++::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::*
++:::::::::::::::::::::::::::::::::::::---:-::::::::::::::::::::::::::::::::::::::::::::::::*
++::::::::::::::::::::::::::::::::::=*&&&&&#+-:-::::::::::::::::::::::::::::-:::--::::::::::*
++::::::::::::::::::::::::::::::::=&&&&&&&&&&&*-:::::::::::::::::::::::::--+&&&&&#=-::::::::*
++:::::::::::::::::::::::::::::::-#&&&#-::-#&&&*-::::::::::::::::::::::--&&&&&&&&&&#-:::::::*
++::::::::::::::::::::::::::::::-#&&&&-:--:-&&&&-:::::::::::::::::::::--&&&&#-::=&&&#-::::::*
++::::::::::::::::::::::::::::::-&&&&&&&&&&&&&&&-:::::::::::::::::::::-&&&&&#====#&&&=::::::*
++::::::::::::------------::::::-&&&&&&&&&&&&&&#::::::::::::::::::::::=&&&&&&&&&&&&&&=::::::*
++:::::::--------------------:::-=&&&&&&&&&&&&#-::::::::::::::::::::::-&&&&&**##&&&&*:::::::*
++::::::-------------=----------:--+#&&&&&&&#=-::::::::::::::::::::::::-*&&&&&&&&&&+-:-::---*
++::::::------=&&+=#&#---+=-----*+::::::----+=::::::::::::::::::::::::::--+*###*+-:::::----=*
++:::::------+&#==&&&=-=&&*----=#&+::::::::+&#:::::::::::::::::::::::::--=+::::::::-#+--=#&##
++:::::------#&=-#&*---#&+=-----+&&&&=:::-#&*-::-::::::::::--:::::::::::=&#-::::::-#&*-=&&+-#
++::::::------=--=+=---#*--------:-+&&-:-##-::::::----::::*&&*-:---:::::-+&#=:::-*&&+--*&#==&
++:::::::-----------------------::-+&&-:-&#-::::::=&&&+=-+&&&*--*&#:::::::-*&=::=&*-:--=+--=#
++::::::::-------------------::::::#&*::+&#-::::-:-+&&&&&&&&&&&&&#--::::::-#&+::+&+-:-------*
++:::::::::::::----------::::::::::=&&=#&&=:::::::-*&&+=------+&*-::::::::-&&#-*&*--:::-----*
++:::::::::::::::::::::::::::::::::--=++=-::::::::::::::-*&#-::-=-:::::::::=*##*=-::::::::::*
++:::::::::::::::::::::::::::::::-*=::-:::::::::::::::::-##-::-:::::::::::-::::::-::::::::::*
++:::::::::::::::::::-=++******+++&#-+&&--::::::::::::::::::::::::::::::::=&*:-*&=-:::::::::*
++::::::::::::::::-*&&&&&&&&&&&&&&&&&&&&&&##*+---:-:::::::::::::::::::::::-&&*&&&-::::::::-:*
++:::::::::::::::-+&&#++======----::---=+**#&&&&&&&#+=--::::::::::::::::::-*&&&*-::::::::-*&@
++:::::::::::::-=&&&&&&&&&&&&&&&&&&&&&&*+=---:::-=*#&&&&&&*=--:::::::::::::--:-::::::--+&&&**
++:::::::::::::-#&&*----------==+*#&&&&&&&&&&&&&*+-::-:-+#&&&&&*-:::::::::::::::::--=&&&#--*@
++:::::::::::::=&&&=---------------------==+*#&&&&&&&&##*=--=+#&&&&*=:-::::::::::-*&&&+-*&&&@
++-:::::::::-:-*&&#-------------------------------=+*#&&&&&&&*+--+#&&&#=-:::::--=&&#-+&&&#=-*
++-------------#&&=---------------------------------------=*#&&&&&#==#&&&&+---=&&#-*&&&+----*
+      [31m [5m     //   / /     //   ) )     //   ) )     //   ) )     //   ) )[0m
+      [31m [5m    //____       //___/ /     //___/ /     //   / /     //___/ /[0m
+      [31m [5m   / ____       / ___ (      / ___ (      //   / /     / ___ ([0m
+      [31m [5m  //           //   | |     //   | |     //   / /     //   | |[0m
+      [31m [5m //____/ /    //    | |    //    | |    ((___/ /     //    | |[0m
+[31m*************************************************************************[0m
+[31m*                           FAIL                                  *[0m
+[31m*                           ans =   x                           *[0m
+[31m*                          yours = 237                          *[0m
+[31m*                           i =           0                           *[0m
+[31m*                           j =           0                           *[0m
+[31m*************************************************************************[0m
+$finish called from file "PATTERN.v", line 339.
+$finish at simulation time          92930000 ps
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 92930000 ps
+CPU Time:      0.650 seconds;       Data structure size:  15.9Mb
+Tue Apr 14 16:01:21 2026
+CPU time: 5.591 seconds to compile + 1.158 seconds to elab + .704 seconds to link + .685 seconds in simulation

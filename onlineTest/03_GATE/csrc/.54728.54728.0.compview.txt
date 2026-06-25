@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1776019943.810749572, "rt":6.01, "ut":5.07, "st":0.60}}
+{"vcselab":{"timestamp_begin":1776019949.897649500, "rt":1.50, "ut":0.94, "st":0.09}}
+{"link":{"timestamp_begin":1776019951.474827992, "rt":0.36, "ut":0.30, "st":0.26}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1776019943.259833664}
+{"VCS_COMP_START_TIME": 1776019943.259833664}
+{"VCS_COMP_END_TIME": 1776019992.710504045}
+{"VCS_USER_OPTIONS": "-timescale=1ns/1fs -j8 -sverilog +v2k -full64 -Mupdate -R -debug_access+all -f filelist.f -o simv -l vcs.log -P /usr/cad/synopsys/verdi/2019.06//share/PLI/VCS/linux64/novas.tab /usr/cad/synopsys/verdi/2019.06//share/PLI/VCS/linux64/pli.a -v /RAID2/COURSE/BackUp/2023_Spring/iclab/iclabta01/UMC018_CBDK/CIC/Verilog/fsa0m_a_generic_core_30.lib.src +define+GATE +maxdelays +neg_tchk +nowarnNTCDSN"}
+{"vcs1": {"peak_mem": 410420}}
+{"stitch_vcselab": {"peak_mem": 259432}}

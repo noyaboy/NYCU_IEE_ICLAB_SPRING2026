@@ -1,0 +1,11 @@
+#@ # 
+#@ # Running lc_shell Version T-2022.03 for linux64 -- Feb 22, 2022
+#@ # Date:   Sat Feb 14 16:00:24 2026
+#@ # Run by: iclabTA09@ee24
+#@ 
+
+read_lib SRAM_256x72_WC.lib
+write_lib SRAM_256x72_WC -output SRAM_256x72_WC.db
+read_lib SRAM_256x128_WC.lib
+write_lib SRAM_256x128_WC -output SRAM_256x128_WC.db
+exit

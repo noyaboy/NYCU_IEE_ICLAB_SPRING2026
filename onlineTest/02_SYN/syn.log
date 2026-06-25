@@ -1,0 +1,298 @@
+#======================================================
+#
+# Synopsys Synthesis Scripts (Design Vision dctcl mode)
+#
+#======================================================
+#======================================================
+#  Set Libraries
+#======================================================
+#
+#set search_path {./../01_RTL \
+#                 ./../04_MEM/ \
+#                                 /RAID2/COURSE/BackUp/2023_Spring/iclab/iclabta01/UMC018_CBDK/CIC/SynopsysDC/db/ \
+#                 /~iclabta01/umc018/Synthesis/ }
+#                 /usr/synthesis/libraries/syn/ \
+#                  /usr/synthesis/dw/ }
+#set synthetic_library {dw_foundation.sldb}
+#set link_library {MYMEMORY_WC.db MEMORY2_WC.db fsa0m_a_generic_core_ss1p62v125c.db fsa0m_a_generic_core_ff1p98vm40c.db fsa0m_a_t33_generic_io_ss1p62v125c.db fsa0m_a_t33_generic_io_tt1p8v25c.db dw_foundation.sldb} 
+#set target_library {slow.db}
+#
+#======================================================
+# (A) Global Parameters
+#======================================================
+set DESIGN "OT_DESIGN"
+OT_DESIGN
+set CYCLE 20.0
+20.0
+set INPUT_DLY [expr 0.5*$CYCLE]  
+10.0
+set OUTPUT_DLY [expr 0.5*$CYCLE]
+10.0
+#======================================================
+# (B) Read RTL Code
+#======================================================
+# (B-1) analyze + elaborate
+set hdlin_auto_save_templates TRUE
+TRUE
+analyze -f sverilog $DESIGN\.v 
+Running PRESTO HDLC
+Compiling source file ../01_RTL/OT_DESIGN.v
+Error:  ../01_RTL/OT_DESIGN.v:66: Syntax error at or near token ';'. (VER-294)
+Error:  ../01_RTL/OT_DESIGN.v:67: Syntax error at or near token ';'. (VER-294)
+Error:  ../01_RTL/OT_DESIGN.v:68: Syntax error at or near token ';'. (VER-294)
+*** Presto compilation terminated with 3 errors. ***
+Loading db file '/RAID2/COURSE/BackUp/2023_Spring/iclab/iclabta01/UMC018_CBDK/CIC/SynopsysDC/db/fsa0m_a_generic_core_ss1p62v125c.db'
+Loading db file '/RAID2/COURSE/BackUp/2023_Spring/iclab/iclabta01/UMC018_CBDK/CIC/SynopsysDC/db/fsa0m_a_generic_core_ff1p98vm40c.db'
+Loading db file '/RAID2/COURSE/BackUp/2023_Spring/iclab/iclabta01/UMC018_CBDK/CIC/SynopsysDC/db/fsa0m_a_t33_generic_io_ss1p62v125c.db'
+Loading db file '/RAID2/COURSE/BackUp/2023_Spring/iclab/iclabta01/UMC018_CBDK/CIC/SynopsysDC/db/fsa0m_a_t33_generic_io_ff1p98vm40c.db'
+Loading db file '/RAID2/COURSE/2026_Spring/iclab/iclabTA06/ot/04_MEM/SUMA180_4096X8X1BM4_WC.db'
+Loading db file '/usr/cad/synopsys/synthesis/cur/libraries/syn/dw_foundation.sldb'
+Loading db file '/usr/cad/synopsys/synthesis/cur/libraries/syn/standard.sldb'
+0
+elaborate $DESIGN  
+Loading db file '/usr/cad/synopsys/synthesis/2022.03/libraries/syn/gtech.db'
+Loading db file '/usr/cad/synopsys/synthesis/2022.03/libraries/syn/standard.sldb'
+  Loading link library 'fsa0m_a_generic_core_ss1p62v125c'
+  Loading link library 'fsa0m_a_generic_core_ff1p98vm40c'
+  Loading link library 'fsa0m_a_t33_generic_io_ss1p62v125c'
+  Loading link library 'fsa0m_a_t33_generic_io_ff1p98vm40c'
+  Loading link library 'SUMA180_4096X8X1BM4_WC'
+  Loading link library 'gtech'
+Running PRESTO HDLC
+Warning:  File /RAID2/COURSE/2026_Spring/iclab/iclabTA06/ot/02_SYN/OT_DESIGN-verilog.pvl not found, or does not contain a usable description of OT_DESIGN. (ELAB-320)
+Presto compilation completed successfully.
+0
+# (B-2) read_sverilog
+#read_sverilog $DESIGN\.v
+# (B-3) set current design
+current_design $DESIGN
+Error: Can't find design 'OT_DESIGN'. (UID-109)
+Error: Current design is not defined. (UID-4)
+link
+Error: Current design is not defined. (UID-4)
+0
+#======================================================
+#  (C) Global Setting
+#======================================================
+set_wire_load_mode top
+Error: Current design is not defined. (UID-4)
+0
+set_operating_conditions -max WCCOM -max_library fsa0m_a_generic_core_ss1p62v125c -min BCCOM -min_library fsa0m_a_generic_core_ff1p98vm40c
+Error: Current design is not defined. (UID-4)
+0
+set_wire_load_model -name G50K -library fsa0m_a_generic_core_ss1p62v125c
+Error: Current design is not defined. (UID-4)
+0
+set_wire_load_model -name G50K -library fsa0m_a_generic_core_ff1p98vm40c
+Error: Current design is not defined. (UID-4)
+0
+#======================================================
+#  (D) Set Design Constraints
+#======================================================
+# (D-1) Setting Clock Constraints
+create_clock -name clk -period $CYCLE [get_ports clk] 
+Error: Current design is not defined. (UID-4)
+Error: Can't find port 'clk'. (UID-109)
+Error: Value for list 'source_objects' must have 1 elements. (CMD-036)
+0
+set_dont_touch_network             [get_clocks clk]
+Error: Current design is not defined. (UID-4)
+Error: Can't find clock 'clk'. (UID-109)
+Error: Value for list '<object_list>' must have 1 elements. (CMD-036)
+0
+set_fix_hold                       [get_clocks clk]
+Error: Current design is not defined. (UID-4)
+Error: Can't find clock 'clk'. (UID-109)
+Error: Value for list '<clock_list>' must have 1 elements. (CMD-036)
+0
+set_clock_uncertainty       0.1    [get_clocks clk]
+Error: Current design is not defined. (UID-4)
+Error: Can't find clock 'clk'. (UID-109)
+Error: Value for list 'object_list' must have 1 elements. (CMD-036)
+0
+#set_clock_latency           2.0    [get_clocks clk] 
+set_input_transition        0.5    [all_inputs] 
+Error: Current design is not defined. (UID-4)
+Error: Value for list 'port_list' must have 1 elements. (CMD-036)
+0
+set_clock_transition        0.1    [all_clocks] 
+Error: Current design is not defined. (UID-4)
+Error: Value for list 'clock_list' must have 1 elements. (CMD-036)
+0
+# (D-2) Setting in/out Constraints
+set_input_delay   -max  $INPUT_DLY  -clock clk   [all_inputs] ;  # set_up time check 
+Error: Current design is not defined. (UID-4)
+Error: Current design is not defined. (UID-4)
+Error: Can't find clock 'clk'. (UID-109)
+Error: Value for list '-clock' must have 1 elements. (CMD-036)
+Error: Value for list 'port_pin_list' must have 1 elements. (CMD-036)
+0
+set_input_delay   -min  0           -clock clk   [all_inputs] ;  # hold   time check 
+Error: Current design is not defined. (UID-4)
+Error: Current design is not defined. (UID-4)
+Error: Can't find clock 'clk'. (UID-109)
+Error: Value for list '-clock' must have 1 elements. (CMD-036)
+Error: Value for list 'port_pin_list' must have 1 elements. (CMD-036)
+0
+set_output_delay  -max  $OUTPUT_DLY -clock clk   [all_outputs] ; # set_up time check 
+Error: Current design is not defined. (UID-4)
+Error: Current design is not defined. (UID-4)
+Error: Can't find clock 'clk'. (UID-109)
+Error: Value for list '-clock' must have 1 elements. (CMD-036)
+Error: Value for list 'port_pin_list' must have 1 elements. (CMD-036)
+0
+set_output_delay  -min  0           -clock clk   [all_outputs] ; # hold   time check 
+Error: Current design is not defined. (UID-4)
+Error: Current design is not defined. (UID-4)
+Error: Can't find clock 'clk'. (UID-109)
+Error: Value for list '-clock' must have 1 elements. (CMD-036)
+Error: Value for list 'port_pin_list' must have 1 elements. (CMD-036)
+0
+set_input_delay 0 -clock clk clk
+Error: Current design is not defined. (UID-4)
+Error: Can't find clock 'clk'. (UID-109)
+Error: Value for list '-clock' must have 1 elements. (CMD-036)
+Error: Current design is not defined. (UID-4)
+Error: Can't find object 'clk'. (UID-109)
+Error: Value for list 'port_pin_list' must have 1 elements. (CMD-036)
+0
+set_input_delay 0 -clock clk rst_n
+Error: Current design is not defined. (UID-4)
+Error: Can't find clock 'clk'. (UID-109)
+Error: Value for list '-clock' must have 1 elements. (CMD-036)
+Error: Current design is not defined. (UID-4)
+Error: Can't find object 'rst_n'. (UID-109)
+Error: Value for list 'port_pin_list' must have 1 elements. (CMD-036)
+0
+#set_max_delay $CYCLE -from [all_inputs] -to [all_outputs]
+# (D-3) Setting Design Environment
+set_driving_cell -library fsa0m_a_t33_generic_io_ss1p62v125c -lib_cell  XMD  -pin {O}  [get_ports clk]
+Error: Current design is not defined. (UID-4)
+Error: Can't find port 'clk'. (UID-109)
+Error: Value for list 'port_list' must have 1 elements. (CMD-036)
+0
+set_driving_cell -library fsa0m_a_t33_generic_io_ss1p62v125c -lib_cell  XMD  -pin {O}  [remove_from_collection [all_inputs] [get_ports clk]]
+Error: Current design is not defined. (UID-4)
+Error: Current design is not defined. (UID-4)
+Error: Can't find port 'clk'. (UID-109)
+Error: Value for list 'port_list' must have 1 elements. (CMD-036)
+0
+set_load  [load_of "fsa0m_a_t33_generic_io_ss1p62v125c/YA2GSD/I"]       [all_outputs] ; # ~= 0.024
+Error: Current design is not defined. (UID-4)
+Error: Value for list 'objects' must have 1 elements. (CMD-036)
+0
+# set_load 0.05 [all_outputs]
+# (D-4) Setting DRC Constraint
+#set_max_delay           0     ; # Optimize delay max effort                 
+#set_max_area            0      ; # Optimize area max effort           
+set_max_transition      3       [all_inputs]   ; # U18 LUT Max Transition Value  
+Error: Current design is not defined. (UID-4)
+Error: Value for list 'object_list' must have 1 elements. (CMD-036)
+0
+set_max_capacitance     0.15    [all_inputs]   ; # U18 LUT Max Capacitance Value
+Error: Current design is not defined. (UID-4)
+Error: Value for list 'object_list' must have 1 elements. (CMD-036)
+0
+set_max_fanout          10      [all_inputs]
+Error: Current design is not defined. (UID-4)
+Error: Value for list 'object_list' must have 1 elements. (CMD-036)
+0
+# set_dont_use slow/JKFF*
+#set_dont_touch [get_cells core_reg_macro]
+#set hdlin_ff_always_sync_set_reset true
+# (D-5) Report Clock skew
+report_clock -skew clk
+Error: Current design is not defined. (UID-4)
+Error: Can't find clock 'clk'. (UID-109)
+Error: Value for list 'clock_list' must have 1 elements. (CMD-036)
+0
+check_timing
+Error: Current design is not defined. (UID-4)
+0
+#======================================================
+#  (E) Optimization
+#======================================================
+check_design > Report/$DESIGN\.check
+set_fix_multiple_port_nets -all -buffer_constants [get_designs *]
+Error: Can't find designs matching '*'. (UID-109)
+Error: Value for list 'design_list' must have 1 elements. (CMD-036)
+0
+set_fix_hold [all_clocks]
+Error: Current design is not defined. (UID-4)
+Error: Value for list '<clock_list>' must have 1 elements. (CMD-036)
+0
+compile_ultra
+Error: Current design is not defined. (UID-4)
+0
+#uniquify
+#compile
+#======================================================
+#  (F) Output Reports 
+#======================================================
+report_design  >  Report/$DESIGN\.design
+report_resource >  Report/$DESIGN\.resource
+report_timing -max_paths 3 >  Report/$DESIGN\.timing
+report_area >  Report/$DESIGN\.area
+report_power > Report/$DESIGN\.power
+report_clock > Report/$DESIGN\.clock
+report_port >  Report/$DESIGN\.port
+report_power >  Report/$DESIGN\.power
+#report_reference > Report/$DESIGN\.reference
+#======================================================
+#  (G) Change Naming Rule
+#======================================================
+set bus_inference_style "%s\[%d\]"
+%s[%d]
+set bus_naming_style "%s\[%d\]"
+%s[%d]
+set hdlout_internal_busses true
+true
+change_names -hierarchy -rule verilog
+Error: Current design is not defined. (UID-4)
+0
+define_name_rules name_rule -allowed "a-z A-Z 0-9 _" -max_length 255 -type cell
+1
+define_name_rules name_rule -allowed "a-z A-Z 0-9 _[]" -max_length 255 -type net
+1
+define_name_rules name_rule -map {{"\\*cell\\*" "cell"}}
+1
+define_name_rules name_rule -case_insensitive
+1
+change_names -hierarchy -rules name_rule
+Error: Current design is not defined. (UID-4)
+0
+#======================================================
+#  (H) Output Results
+#======================================================
+set verilogout_higher_designs_first true
+true
+write -format verilog -output Netlist/$DESIGN\_SYN.v -hierarchy
+Error: No files or designs were specified. (UID-22)
+0
+write -format ddc     -hierarchy -output $DESIGN\_SYN.ddc
+Error: No files or designs were specified. (UID-22)
+0
+write_sdf -version 3.0 -context verilog -load_delay cell Netlist/$DESIGN\_SYN.sdf -significant_digits 6
+Error: Current design is not defined. (UID-4)
+0
+write_sdc Netlist/$DESIGN\_SYN.sdc
+Error: Current design is not defined. (UID-4)
+0
+#======================================================
+#  (I) Finish and Quit
+#======================================================
+report_area
+Error: Current design is not defined. (UID-4)
+0
+report_timing 
+Error: Current design is not defined. (UID-4)
+0
+exit
+
+Memory usage for this session 170 Mbytes.
+Memory usage for this session including child processes 170 Mbytes.
+CPU usage for this session 2 seconds ( 0.00 hours ).
+Elapsed time for this session 3 seconds ( 0.00 hours ).
+
+Thank you...
+

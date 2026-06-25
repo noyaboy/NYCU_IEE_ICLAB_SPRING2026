@@ -1,0 +1,57 @@
+wvResizeWindow -win $_nWave1 8 31 1536 793
+wvResizeWindow -win $_nWave1 0 23 1536 793
+wvResizeWindow -win $_nWave1 8 31 893 202
+wvResizeWindow -win $_nWave1 8 31 893 202
+wvResizeWindow -win $_nWave1 8 31 893 202
+wvResizeWindow -win $_nWave1 8 31 893 202
+wvResizeWindow -win $_nWave1 8 31 893 202
+wvResizeWindow -win $_nWave1 8 31 893 202
+wvResizeWindow -win $_nWave1 8 31 893 202
+wvResizeWindow -win $_nWave1 8 31 893 202
+wvResizeWindow -win $_nWave1 8 31 893 202
+wvResizeWindow -win $_nWave1 0 23 1536 793
+wvResizeWindow -win $_nWave1 0 0 1536 841
+wvRestoreSignal -win $_nWave1 \
+           "/RAID2/COURSE/2026_Spring/iclab/iclabTA06/Lab11_2025F/01_RTL/signal.rc" \
+           -overWriteAutoAlias on -appendSignals on
+wvResizeWindow -win $_nWave1 0 23 1536 793
+wvGetSignalOpen -win $_nWave1
+wvGetSignalSetScope -win $_nWave1 "/TESTBED/u_PATTERN"
+wvSetPosition -win $_nWave1 {("G1" 9)}
+wvSetPosition -win $_nWave1 {("G1" 9)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_design/clk} \
+{/TESTBED/u_design/cs\[3:0\]} \
+{/TESTBED/u_design/in_data\[7:0\]} \
+{/TESTBED/u_design/in_valid_cmd} \
+{/TESTBED/u_design/out_data\[7:0\]} \
+{/TESTBED/u_design/out_valid} \
+{/TESTBED/u_design/rst_n} \
+{/TESTBED/u_design/cnt\[20:0\]} \
+{/TESTBED/u_PATTERN/cntt} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSetPosition -win $_nWave1 {("G1" 9)}
+wvSetPosition -win $_nWave1 {("G1" 9)}
+wvSetPosition -win $_nWave1 {("G1" 9)}
+wvAddSignal -win $_nWave1 -clear
+wvAddSignal -win $_nWave1 -group {"G1" \
+{/TESTBED/u_design/clk} \
+{/TESTBED/u_design/cs\[3:0\]} \
+{/TESTBED/u_design/in_data\[7:0\]} \
+{/TESTBED/u_design/in_valid_cmd} \
+{/TESTBED/u_design/out_data\[7:0\]} \
+{/TESTBED/u_design/out_valid} \
+{/TESTBED/u_design/rst_n} \
+{/TESTBED/u_design/cnt\[20:0\]} \
+{/TESTBED/u_PATTERN/cntt} \
+}
+wvAddSignal -win $_nWave1 -group {"G2" \
+}
+wvSelectSignal -win $_nWave1 {( "G1" 9 )} 
+wvSetPosition -win $_nWave1 {("G1" 9)}
+wvGetSignalClose -win $_nWave1
+wvExit
