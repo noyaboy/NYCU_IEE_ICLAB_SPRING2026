@@ -1,4 +1,4 @@
-修完把整學期的東西做個整理。
+修完把整學期的東西做個整理。 
 這門課除了爬天梯（第一名滿分、最後一名零分）、每週demo（沒過分數打五折或七折），主要熟悉完整的數位IC設計流程：   
  
 RTL，synthesis，CDC，clock/power gating，System Verilog，SVA，APR，IR drop，signoff，從頭到尾走遍。期中期末書面考很細，但能逼自己把每階段細節弄懂。
